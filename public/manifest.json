@@ -1,0 +1,23 @@
+{
+  "name": "NUMETRIX – Analítica Estadística del Azar",
+  "short_name": "NUMETRIX",
+  "description": "Plataforma de exploración y estadística descriptiva de resultados históricos de loterías. No predice resultados ni recomienda números para jugar.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0D1214",
+  "theme_color": "#0D1214",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
